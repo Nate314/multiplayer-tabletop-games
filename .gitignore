@@ -34,3 +34,6 @@ data
 # Playwright output
 test-results
 playwright-report
+
+# Firebase CLI deploy cache
+.firebase/
