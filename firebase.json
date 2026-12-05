@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "site": "nathangawith-multiplayer-tabletop-games",
+    "public": "dist",
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
